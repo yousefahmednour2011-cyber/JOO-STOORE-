@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="JOO STOORE - باقات شحن شدات PUBG Mobile وطلب عبر واتساب.">
+<title>JOO STOORE | شحن UC</title>
+<style>
+:root{--red:#ef233c;--bg:#090909;--panel:#171717;--muted:#bdbdbd}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#fff;font-family:Arial,Tahoma,sans-serif}
+header{padding:34px 18px;text-align:center;background:linear-gradient(135deg,#240006,#080808 60%,#3b0009);border-bottom:2px solid var(--red)}
+.logo{font-size:clamp(34px,8vw,58px);font-weight:900;letter-spacing:2px}.logo span{color:var(--red)}
+header p{color:#ddd;margin:10px 0 0}
+main{max-width:1000px;margin:24px auto;padding:0 14px}
+.notice{background:#241519;border:1px solid #7e1b2a;border-radius:12px;padding:13px;color:#f4dce0;line-height:1.7}
+h2{margin:26px 0 14px;border-right:4px solid var(--red);padding-right:10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}
+.card{background:var(--panel);border:1px solid #343434;border-radius:14px;padding:16px;text-align:center}
+.amount{font-size:23px;font-weight:bold;color:#fff}.bonus{color:#ff7b89;font-size:14px;margin:7px 0}
+.price{font-size:20px;color:#ff5368;font-weight:bold}
+form{margin-top:22px;background:var(--panel);padding:18px;border-radius:14px;border:1px solid #333}
+label{display:block;margin:13px 0 7px}
+input,select{width:100%;padding:13px;border-radius:9px;border:1px solid #555;background:#0d0d0d;color:white;font-size:16px}
+button{width:100%;margin-top:18px;padding:14px;background:var(--red);color:white;border:0;border-radius:10px;font-size:18px;font-weight:bold;cursor:pointer}
+.small{font-size:13px;color:var(--muted);line-height:1.7}
+footer{text-align:center;color:#aaa;padding:28px 12px}
+</style>
+</head>
+<body>
+<header>
+ <div class="logo">JOO <span>STOORE</span></div>
+ <p>متجر باقات UC — اطلب بسهولة عبر واتساب</p>
+</header>
+<main>
+ <div class="notice">
+  <strong>تنبيه:</strong> الأسعار المعروضة مرجعية وقد تتغير حسب عروض وطرق الدفع. المتجر مستقل وغير تابع أو معتمد من PUBG MOBILE أو Midasbuy.
+ </div>
+ <h2>باقات الشدات والأسعار</h2>
+ <div class="grid" id="packages">
+  <div class="card"><div class="amount">30 UC</div><div class="price">23.99 جنيه</div></div>
+  <div class="card"><div class="amount">60 UC</div><div class="price">47.99 جنيه</div></div>
+  <div class="card"><div class="amount">325 UC</div><div class="bonus">300 + 25 مكافأة</div><div class="price">239.99 جنيه</div></div>
+  <div class="card"><div class="amount">660 UC</div><div class="bonus">600 + 60 مكافأة</div><div class="price">479.99 جنيه</div></div>
+  <div class="card"><div class="amount">1,800 UC</div><div class="bonus">1,500 + 300 مكافأة</div><div class="price">1,199.99 جنيه</div></div>
+  <div class="card"><div class="amount">3,850 UC</div><div class="bonus">3,000 + 850 مكافأة</div><div class="price">2,399.99 جنيه</div></div>
+  <div class="card"><div class="amount">8,100 UC</div><div class="bonus">6,000 + 2,100 مكافأة</div><div class="price">4,799.99 جنيه</div></div>
+  <div class="card"><div class="amount">16,200 UC</div><div class="bonus">12,000 + 4,200 مكافأة</div><div class="price">9,599.99 جنيه</div></div>
+  <div class="card"><div class="amount">24,300 UC</div><div class="bonus">18,000 + 6,300 مكافأة</div><div class="price">14,399.99 جنيه</div></div>
+  <div class="card"><div class="amount">32,400 UC</div><div class="bonus">24,000 + 8,400 مكافأة</div><div class="price">19,199.99 جنيه</div></div>
+  <div class="card"><div class="amount">40,500 UC</div><div class="bonus">30,000 + 10,500 مكافأة</div><div class="price">23,999.99 جنيه</div></div>
+  <div class="card"><div class="amount">48,600 UC</div><div class="bonus">36,000 + 12,600 مكافأة</div><div class="price">28,799.99 جنيه</div></div>
+  <div class="card"><div class="amount">81,000 UC</div><div class="bonus">60,000 + 21,000 مكافأة</div><div class="price">47,999.99 جنيه</div></div>
+ </div>
+ <form id="order">
+  <h2 style="margin-top:0">اطلب باقتك</h2>
+  <label for="player">Player ID</label>
+  <input id="player" inputmode="numeric" placeholder="اكتب رقم اللاعب" required>
+  <p class="small">اسم اللاعب لا يمكن جلبه تلقائيًا حاليًا؛ يلزم ربط خدمة تحقق رسمية وموثوقة. لا تدخل كلمة مرور اللعبة أو رمز تسجيل الدخول.</p>
+  <label for="pack">اختر الباقة</label>
+  <select id="pack" required>
+   <option value="">اختر الباقة</option>
+   <option>30 UC — 23.99 جنيه</option><option>60 UC — 47.99 جنيه</option>
+   <option>325 UC — 239.99 جنيه</option><option>660 UC — 479.99 جنيه</option>
+   <option>1,800 UC — 1,199.99 جنيه</option><option>3,850 UC — 2,399.99 جنيه</option>
+   <option>8,100 UC — 4,799.99 جنيه</option><option>16,200 UC — 9,599.99 جنيه</option>
+   <option>24,300 UC — 14,399.99 جنيه</option><option>32,400 UC — 19,199.99 جنيه</option>
+   <option>40,500 UC — 23,999.99 جنيه</option><option>48,600 UC — 28,799.99 جنيه</option>
+   <option>81,000 UC — 47,999.99 جنيه</option>
+  </select>
+  <button type="submit">إرسال الطلب عبر واتساب</button>
+ </form>
+ <p class="small">تحقق من Player ID والباقة والسعر قبل تأكيد أي عملية. يجب أن تتم المدفوعات والتعاملات التجارية بإشراف ولي الأمر.</p>
+</main>
+<footer>© JOO STOORE</footer>
+<script>
+document.getElementById('order').addEventListener('submit',function(e){
+ e.preventDefault();
+ const id=document.getElementById('player').value.trim();
+ const pack=document.getElementById('pack').value;
+ const msg=`مرحبًا JOO STOORE، أريد الاستفسار عن طلب شحن PUBG Mobile.%0APlayer ID: ${encodeURIComponent(id)}%0Aالباقة: ${encodeURIComponent(pack)}%0Aمن فضلكم أكدوا السعر والطلب.`;
+ window.open('https://wa.me/201116227510?text='+msg,'_blank');
+});
+</script>
+</body></html>
